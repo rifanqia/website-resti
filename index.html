@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#152d50">
+<title>Untuk Resti — Dunia Kecil yang Tenang</title>
+<style>
+:root{--sky:#a9dcff;--blue:#69b7ed;--deep:#28618f;--ink:#23445f;--glass:rgba(255,255,255,.73);--line:#d7edfb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:linear-gradient(145deg,#e9f8ff,#bde5ff 48%,#edf9ff);min-height:100vh;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;border-radius:50%;pointer-events:none;z-index:-2;background:rgba(255,255,255,.4);filter:blur(3px);animation:cloudDrift 20s ease-in-out infinite alternate}body:before{width:380px;height:380px;left:-170px;top:8%}body:after{width:310px;height:310px;right:-140px;bottom:4%;animation-delay:-8s}
+@keyframes cloudDrift{to{transform:translate(90px,-35px) scale(1.1)}}@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}@keyframes bob{50%{transform:translateY(-12px) rotate(2deg)}}@keyframes driftUp{to{transform:translateY(-110vh) rotate(45deg);opacity:0}}@keyframes glow{50%{box-shadow:0 0 0 18px #8bcfff00,0 0 38px #fff}}@keyframes breathe{0%,100%{transform:scale(.85)}50%{transform:scale(1.18)}}@keyframes twinkle{50%{opacity:.35;transform:scale(.7)}}@keyframes slideIn{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
+button,input,textarea{font:inherit}button{cursor:pointer}.gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:linear-gradient(145deg,#a9dcff,#eaf8ff);transition:opacity 1.1s,visibility 1.1s}.gate.hide{opacity:0;visibility:hidden}.gatebox,.card{background:var(--glass);backdrop-filter:blur(16px);border:1px solid #ffffffd9;box-shadow:0 18px 55px #4289b729;border-radius:28px}.gatebox{width:min(420px,100%);padding:34px 26px;text-align:center;animation:rise 1s both}.gateicon{font-size:50px;animation:bob 4s ease-in-out infinite}.eyebrow{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#528db7;font-weight:800}.gate h1{font-size:29px;color:#3478a9;margin:12px 0}.gate p{color:#5c7e98;line-height:1.75}.pins{display:flex;justify-content:center;gap:9px;margin:23px 0}.pins input{width:51px;height:57px;border:1.5px solid #acd9f5;border-radius:15px;background:#fff;text-align:center;font-size:24px;color:var(--deep);outline:none}.pins input:focus{border-color:#4c9bd5;box-shadow:0 0 0 4px #d7efff}.btn{border:0;border-radius:99px;padding:12px 20px;background:linear-gradient(110deg,#64b2ed,#8bcdf7);color:white;font-weight:750;box-shadow:0 8px 18px #76bce64d;transition:.25s}.btn:hover{transform:translateY(-2px);filter:saturate(1.1)}.btn.light{background:#fff;color:#4d8bb8;border:1px solid var(--line);box-shadow:none}.error{height:21px;color:#bd6680;font-size:13px;margin-top:8px}
+main{max-width:1000px;margin:auto;padding:22px 18px 70px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#527b9b;font-size:12px}.pill{background:#ffffffa6;border:1px solid #fff;padding:9px 13px;border-radius:99px}.hero{text-align:center;padding:58px 10px 42px}.hero .cloud{display:block;font-size:49px;animation:bob 5s ease-in-out infinite}.hero h1{font-size:clamp(39px,8vw,70px);line-height:1.06;letter-spacing:-2.5px;color:#3276a8;margin:17px 0 12px}.hero p{max-width:630px;margin:auto;color:#557994;line-height:1.9;font-size:16px}.type{min-height:32px;color:#4a8ab8;font-weight:650;margin-top:18px}
+.music{position:sticky;top:10px;z-index:8;display:flex;align-items:center;gap:13px;padding:12px 15px;margin:0 auto 24px;max-width:680px;background:#ffffffd9;border:1px solid white;border-radius:20px;box-shadow:0 9px 28px #4b91bb20;backdrop-filter:blur(14px)}.musicicon{font-size:24px;animation:bob 3s infinite}.musicmeta{min-width:0;flex:1}.musicmeta strong{display:block;font-size:13px;color:#3d759e}.musicmeta span{font-size:11px;color:#7896aa}.music button{border:0;background:#e6f5ff;color:#3f83b1;border-radius:50%;width:37px;height:37px;font-size:15px}.music input{width:72px;accent-color:#69b7ed}.musicstate{font-size:10px;color:#7a9bb2;min-width:46px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.card{padding:23px;opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}.card.visible{opacity:1;transform:none}.wide{grid-column:1/-1}.emoji{font-size:28px;margin-bottom:8px}.card h2{font-size:20px;color:#3476a5;margin:0 0 9px}.card p{line-height:1.75;color:#5b7890;margin:8px 0}.muted{font-size:12px!important;color:#809bad!important}.letter{white-space:pre-line;line-height:1.9;color:#587992;background:#f7fcff;border-radius:18px;padding:18px}.quote{font-size:20px;line-height:1.65;color:#386f99;font-weight:700;min-height:70px}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.center{text-align:center}.breathcircle{width:130px;height:130px;margin:22px auto 15px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#fff,#c5e8ff);color:#397ca9;font-weight:750;box-shadow:0 0 0 9px #ffffff63}.breathcircle.active{animation:breathe 8s ease-in-out infinite}.moods{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:17px 0}.mood{border:1px solid var(--line);background:#fff;border-radius:15px;padding:11px 13px;color:#527b9b}.mood.selected{background:#dff2ff;border-color:#78bce9;transform:translateY(-2px)}.response{text-align:center;min-height:27px;color:#397ba8;font-weight:650;font-size:14px}.field{width:100%;border:1px solid #cde7f8;background:#ffffffd9;border-radius:14px;padding:13px 14px;outline:none;color:#315e7d}.field:focus{border-color:#6db7e8;box-shadow:0 0 0 3px #dff2ff}.journal{min-height:100px;resize:vertical}.stars{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px}.star{border:0;background:#ffffffb8;border-radius:14px;padding:11px 13px;font-size:24px;transition:.2s}.star:hover{transform:scale(1.15) rotate(8deg)}.counter{font-size:13px;color:#5e87a4}
+.memory-meta{display:flex;justify-content:space-between;gap:10px;color:#5e87a4;font-size:12px;margin:14px 2px 8px}
+.memory-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:12px 0}
+.memory-card{min-height:66px;border:1px solid #d7edfb;border-radius:15px;background:linear-gradient(145deg,#fff,#e8f6ff);color:#397ca9;font-size:27px;box-shadow:0 5px 14px #4289b714;transition:transform .25s,background .25s,box-shadow .25s;transform-style:preserve-3d}
+.memory-card:hover{transform:translateY(-2px)}
+.memory-card.revealed{background:#fff;border-color:#8cccf1;animation:memoryFlip .35s ease both}
+.memory-card.matched{background:#e6f8ec;border-color:#9bd8ae;animation:matchPop .45s ease both}
+@keyframes memoryFlip{from{transform:rotateY(85deg);opacity:.55}to{transform:rotateY(0);opacity:1}}
+@keyframes matchPop{50%{transform:scale(1.08)}100%{transform:scale(1)}}
+@media(max-width:420px){.memory-grid{gap:6px}.memory-card{min-height:58px;font-size:24px}}
+.checkrow{display:flex;align-items:center;gap:9px;padding:9px 0;color:#557994}.checkrow input{accent-color:#64b2ed;width:17px;height:17px}.footer{text-align:center;padding:40px 10px 5px;color:#7193aa;font-size:13px;line-height:1.9}.floaty{position:fixed;bottom:-30px;z-index:-1;pointer-events:none;animation:driftUp linear forwards;opacity:.7}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#fff;color:#397ca9;padding:12px 18px;border-radius:99px;box-shadow:0 8px 25px #407da533;z-index:30;transition:.3s;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:680px){main{padding:16px 13px 55px}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.hero{padding:45px 4px 32px}.card{padding:20px}.topbar{font-size:10px}.music{gap:8px;padding:10px}.music input{width:55px}.musicstate{display:none}.pins{gap:7px}.pins input{width:46px;height:54px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* Animasi lembut untuk setiap pesan */
+.message-pop{animation:messageBloom .95s cubic-bezier(.2,.8,.2,1) both}
+.flower .stem{height:0}.flower .leaf{opacity:0}.flower .head{opacity:0;transform:scale(.05) rotate(-35deg)}
+@keyframes messageBloom{0%{opacity:0;transform:translateY(18px) scale(.97);filter:blur(5px)}65%{opacity:1;transform:translateY(-3px) scale(1.01);filter:blur(0)}100%{opacity:1;transform:translateY(0) scale(1)}}
+.card h2,.card p,.letter,.quote,.response,.hero p,.hero h1{transition:color .35s}
+.card.message-active{animation:cardGlow 1.1s ease both}
+@keyframes cardGlow{0%{box-shadow:0 18px 55px #4289b729}35%{box-shadow:0 18px 55px #75c8ff55,0 0 0 5px #ffffff70}100%{box-shadow:0 18px 55px #4289b729}}
+/* Kebun bunga: batang tumbuh, kelopak membuka */
+.flower-garden{position:relative;height:190px;overflow:hidden;border-radius:20px;background:linear-gradient(#e5f6ff,#f7fcff);margin-top:14px;display:flex;align-items:flex-end;justify-content:space-evenly;padding:0 10px}
+.flower{position:relative;width:58px;height:160px;display:flex;align-items:flex-end;justify-content:center}
+.flower .stem{position:absolute;bottom:0;width:4px;height:0;background:linear-gradient(#7ecb8c,#4f9d70);border-radius:8px;transform-origin:bottom;animation:stemGrow 2.2s ease-out forwards}
+.flower .leaf{position:absolute;bottom:35px;width:22px;height:11px;background:#7fcf91;border-radius:100% 0 100% 0;opacity:0;animation:leafShow .7s 1.5s forwards}
+.flower .leaf.left{left:7px;transform:rotate(25deg)}.flower .leaf.right{right:5px;transform:scaleX(-1) rotate(25deg);bottom:55px;animation-delay:1.8s}
+.flower .head{position:absolute;bottom:var(--head-bottom,110px);width:46px;height:46px;opacity:0;transform:scale(.05) rotate(-35deg);animation:flowerOpen 1.35s 2s cubic-bezier(.2,.8,.2,1) forwards}
+.flower .petal{position:absolute;left:16px;top:0;width:15px;height:25px;border-radius:70% 70% 45% 45%;background:var(--petal,#ffb8ce);transform-origin:50% 23px;box-shadow:inset 0 -3px 5px #ffffff55}
+.flower .petal:nth-child(1){transform:rotate(0deg)}.flower .petal:nth-child(2){transform:rotate(60deg)}.flower .petal:nth-child(3){transform:rotate(120deg)}.flower .petal:nth-child(4){transform:rotate(180deg)}.flower .petal:nth-child(5){transform:rotate(240deg)}.flower .petal:nth-child(6){transform:rotate(300deg)}
+.flower .center{position:absolute;left:17px;top:17px;width:13px;height:13px;border-radius:50%;background:#ffd76c;box-shadow:0 0 10px #ffe9a1}
+@keyframes stemGrow{to{height:var(--stem-height,100px)}}@keyframes leafShow{to{opacity:1}}@keyframes flowerOpen{0%{opacity:0;transform:scale(.05) rotate(-35deg)}65%{opacity:1;transform:scale(1.13) rotate(8deg)}100%{opacity:1;transform:scale(1) rotate(0)}}\n/* Keadaan awal: benih diam. Animasi inline diaktifkan saat tombol diklik. */\n.flower .stem,.flower .leaf,.flower .head{animation:none}
+.garden-caption{text-align:center;color:#7195ad;font-size:12px;margin:10px 0 0}
+.flower-garden.rebloom .stem{animation:none;height:var(--stem-height,100px)}.flower-garden.rebloom .head{animation:flowerOpen 1.35s cubic-bezier(.2,.8,.2,1) both}
+
+
+/* Gerak ekstra dibuat lambat dan lembut */
+.slow-float{animation:slowFloat 8s ease-in-out infinite}
+@keyframes slowFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes softAppear{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes bubbleRise{to{transform:translateY(-150px) scale(1.35);opacity:0}}
+.surprise-box{background:linear-gradient(145deg,#f5fbff,#e4f4ff);border:1px dashed #a9d8f5;border-radius:20px;padding:18px;text-align:center}
+.surprise-content{display:none;margin-top:14px;padding:15px;background:#fff;border-radius:16px;color:#527b9b;line-height:1.8}
+.surprise-content.open{display:block;animation:softAppear 1.1s ease both}
+.bubble{position:absolute;bottom:5px;width:12px;height:12px;border-radius:50%;background:#fff9;box-shadow:0 0 12px #fff;pointer-events:none;animation:bubbleRise 3s ease-out forwards}
+.sky-mode{background:linear-gradient(150deg,#152d50,#274c73 55%,#172d4b)!important;color:#e7f5ff!important}
+.sky-mode .card,.sky-mode .music,.sky-mode .pill{background:#24476dcc!important;border-color:#557da0!important}
+.sky-mode .card h2,.sky-mode .hero h1,.sky-mode .quote,.sky-mode .card p,.sky-mode .letter,.sky-mode .topbar{color:#e5f4ff!important}
+.sky-mode .letter,.sky-mode .surprise-box{background:#1c3a5b!important;color:#e5f4ff!important}
+.sky-mode .flower-garden{background:linear-gradient(#294a6c,#1e3855)!important}
+.sky-mode .footer{color:#c2d9ec}
+.sky-mode{background:radial-gradient(ellipse at 50% 0%,#34577f 0%,#1a3557 48%,#101f39 100%)!important;color:#e7f5ff!important;color-scheme:dark}
+.sky-mode:before,.sky-mode:after{background:rgba(159,202,255,.12)!important}
+.sky-mode .gate{background:radial-gradient(ellipse at 50% 15%,#34577f,#152d50 68%,#101f39)!important}
+.sky-mode .gatebox{background:rgba(30,59,91,.92)!important;border-color:#557da0!important;color:#e7f5ff}
+.sky-mode .gate h1,.sky-mode .gate p,.sky-mode .eyebrow{color:#e2f2ff!important}
+.sky-mode .pins input,.sky-mode .field,.sky-mode .mood,.sky-mode .surprise-content{background:#193653!important;color:#e7f5ff!important;border-color:#527b9e!important}
+.sky-mode .btn.light{background:#284b6d!important;color:#e7f5ff!important;border-color:#557da0!important}
+.sky-mode .music button{background:#315778!important;color:#e7f5ff!important}
+.sky-mode .musicmeta strong,.sky-mode .musicmeta span,.sky-mode .musicstate,.sky-mode .hero p,.sky-mode .type,.sky-mode .muted,.sky-mode .counter,.sky-mode .garden-caption,.sky-mode .response{color:#c2d9ec!important}
+.sky-mode .breathcircle{background:radial-gradient(circle,#b9dfff,#487ba8)!important;color:#173653!important}
+.sky-mode .memory-card{background:linear-gradient(145deg,#294d70,#1b3654)!important;color:#e7f5ff!important;border-color:#527b9e!important}
+.sky-mode .memory-card.revealed{background:#365f83!important}.sky-mode .memory-card.matched{background:#285b50!important;border-color:#75b99c!important}
+.sky-mode .mood.selected{background:#315778!important;border-color:#8cccf1!important}
+.sky-mode .flower-garden{border:1px solid #527b9e!important}
+.sky-mode .toast{background:#24476d!important;color:#e7f5ff!important}
+.sky-mode #petalProgress{background:#345775!important}
+.sky-mode .surprise-box{border-color:#648bad!important}
+
+#petalProgress{height:9px;border-radius:20px;background:#e4f3fc;overflow:hidden;margin:13px 0}
+#petalProgress span{display:block;width:0;height:100%;background:linear-gradient(90deg,#f5aeca,#a9d8ff);border-radius:20px;transition:width 1s ease}
+
+
+/* Sapaan khusus Resti */
+.resti-greeting{
+  display:inline-block;
+  margin:12px 0 16px;
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:700;
+  letter-spacing:.025em;
+  line-height:1.18;
+  color:#f5f1ff;
+  text-shadow:0 0 12px rgba(173,190,255,.55),0 0 30px rgba(120,151,255,.28);
+  animation:greetingGlow 4.8s ease-in-out infinite;
+}
+.hero-greeting{
+  font-size:clamp(42px,8vw,70px);
+  background:linear-gradient(110deg,#fff 5%,#c8ddff 45%,#f6d8ff 85%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 13px rgba(171,190,255,.28));
+}
+.gatebox .resti-greeting{font-size:clamp(34px,7vw,48px)}
+@keyframes greetingGlow{
+  0%,100%{text-shadow:0 0 10px rgba(173,190,255,.42),0 0 22px rgba(120,151,255,.2);transform:translateY(0)}
+  50%{text-shadow:0 0 18px rgba(207,218,255,.8),0 0 38px rgba(166,145,255,.38);transform:translateY(-3px)}
+}
+@media(prefers-reduced-motion:reduce){.resti-greeting{animation:none}}
+
+</style>
+</head>
+<body class="sky-mode">
+<div class="gate" id="gate"><div class="gatebox">
+ <div class="gateicon">☁️🔐</div><div class="eyebrow">ruang kecil khusus untukmu</div>
+ <h1 class="resti-greeting">Hai Resti 🤍</h1><p>Ada sedikit kejutan, lagu, dan banyak pesan baik yang menunggumu di dalam. Masukkan PIN-mu, ya.</p>
+ <div class="pins"><input inputmode="numeric" maxlength="1" aria-label="Digit pertama" autofocus><input inputmode="numeric" maxlength="1" aria-label="Digit kedua"><input inputmode="numeric" maxlength="1" aria-label="Digit ketiga"><input inputmode="numeric" maxlength="1" aria-label="Digit keempat"></div>
+ <button class="btn" id="unlock">Masuk perlahan ✨</button><div class="error" id="error"></div><div class="muted">Petunjuk: empat angka rahasia.</div>
+</div></div>
+<main>
+ <div class="topbar"><span class="pill">☁️ RESTI'S LITTLE SKY</span><span class="pill">made with care ♡</span></div>
+ <section class="hero"><span class="cloud">☁️</span><div class="eyebrow">sebuah tempat untuk menarik napas</div><h1 class="resti-greeting hero-greeting">Hai Resti</h1><p>Kalau hari ini terasa berat, singgahlah sebentar. Nggak perlu pura-pura kuat. Di sini, kamu boleh jadi dirimu sendiri—pelan-pelan saja.</p><div class="type" id="typeText"></div></section>
+ <div class="music" aria-label="Pemutar musik"><div class="musicicon">🎧</div><div class="musicmeta"><strong>Little soundtrack for you</strong><span>Bleachers — Merry Christmas, Please Don't Call</span></div><button id="play" aria-label="Putar atau jeda">▶</button><div class="musicstate" id="musicState">Siap diputar</div><input id="volume" aria-label="Volume" type="range" min="0" max="1" step=".05" value=".55"></div>
+ <section class="grid">
+  <article class="card wide"><div class="emoji">💌</div><h2>Surat kecil yang boleh dibaca kapan saja</h2><div class="letter">Hai Resti
+
+Aku tahu mungkin ada kenangan yang masih terasa dekat. Kadang lagu, tempat, atau hal sederhana bisa membawa rindu datang lagi. Kalau hari ini kamu menangis, nggak apa-apa. Kamu nggak harus menyembunyikan perasaanmu.
+
+Tapi jangan lupa: kamu juga punya masa depan yang indah untuk dijalani. Kamu tetap berharga, bahkan ketika sedang sedih. Kamu pantas disayangi dengan tulus, dihargai, dan merasa aman.
+
+Nggak perlu memaksa diri melupakan semuanya hari ini. Istirahat dulu. Minum air, makan yang cukup, dan beri hatimu waktu.
+
+Semoga nanti senyummu kembali hadir dengan tulus. Bukan karena semua kenangan hilang, tetapi karena kamu sudah menemukan damai di dalam dirimu sendiri.
+
+Kamu layak bahagia, Resti. Selalu. 🤍</div></article>
+  <article class="card"><div class="emoji">🌷</div><h2>Pesan baik untuk hari ini</h2><div class="quote" id="quote">Kamu boleh merindukan seseorang, tanpa harus kembali ke masa lalu.</div><div class="actions"><button class="btn" id="quoteBtn">Pesan lainnya ✨</button></div></article>
+  <article class="card center"><div class="emoji">🫧</div><h2>Ruang bernapas</h2><p>Ikuti lingkaran dengan santai. Tarik dan hembuskan napas tanpa dipaksa.</p><div class="breathcircle" id="breathCircle">Siap?</div><div class="muted" id="breathText">Satu menit untuk dirimu sendiri.</div><div class="actions" style="justify-content:center"><button class="btn" id="breathBtn">Mulai 1 menit</button></div></article>
+  <article class="card wide"><div class="emoji">🫶</div><h2>Bagaimana keadaan hatimu sekarang?</h2><p>Pilih satu yang paling mendekati. Semua perasaan boleh ada di sini.</p><div class="moods"><button class="mood" data-mood="sedih">🥺 Sedih</button><button class="mood" data-mood="rindu">🌧️ Rindu</button><button class="mood" data-mood="lelah">😮‍💨 Lelah</button><button class="mood" data-mood="tenang">🌱 Mulai tenang</button><button class="mood" data-mood="bahagia">🌈 Bahagia</button></div><div class="response" id="moodResponse">Apa pun yang kamu rasakan, perasaanmu valid. 🤍</div></article>
+  <article class="card"><div class="emoji">🌻</div><h2>Misi lembut hari ini</h2><p id="mission">Minum segelas air, lalu lihat langit selama satu menit.</p><div class="actions"><button class="btn light" id="missionBtn">Misi baru ↻</button><button class="btn" id="doneBtn">Sudah kulakukan ✓</button></div><div class="muted" id="missionDone"></div></article>
+  <article class="card"><div class="emoji">🧠</div><h2>Daya ingat: tebak gambar</h2><p>Buka dua kartu dan cari gambar yang sama. Santai saja, ini cuma permainan kecil untuk melatih daya ingat. 🤍</p><div class="memory-meta"><span id="memoryMoves">Langkah: 0</span><span id="memoryPairs">Pasangan: 0/6</span></div><div class="memory-grid" id="memoryGrid" aria-label="Permainan mencocokkan gambar"></div><div class="actions"><button class="btn light" id="memoryReset">Main lagi ↻</button></div><div class="counter" id="memoryMessage" aria-live="polite">Temukan enam pasangan gambar yang sama!</div></article>
+  <article class="card wide center"><div class="emoji">🌱</div><h2>Kebun kecil untuk Resti</h2><p>Seperti bunga, hati juga punya waktunya sendiri untuk tumbuh dan mekar. Bunga-bunganya akan diam dulu. Tekan tombol saat kamu ingin melihat mereka tumbuh dan mekar perlahan.</p><div class="flower-garden" id="flowerGarden" aria-label="Animasi bunga tumbuh dan mekar">
+   <div class="flower" style="--stem-height:82px;--head-bottom:82px;--petal:#ffb7ca"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="head"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><b class="center"></b></span></div>
+   <div class="flower" style="--stem-height:115px;--head-bottom:115px;--petal:#b9b4ff"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="head"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><b class="center"></b></span></div>
+   <div class="flower" style="--stem-height:96px;--head-bottom:96px;--petal:#ffd08f"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="head"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><b class="center"></b></span></div>
+   <div class="flower" style="--stem-height:125px;--head-bottom:125px;--petal:#ffb7a8"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="head"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><b class="center"></b></span></div>
+   <div class="flower" style="--stem-height:88px;--head-bottom:88px;--petal:#a8d9ff"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="head"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><b class="center"></b></span></div>
+  </div><div class="garden-caption" id="gardenCaption">Bunga masih berupa benih kecil. Klik tombol untuk mulai menumbuhkannya 🌱</div><div class="actions" style="justify-content:center"><button class="btn" id="rebloom">Mekarkan lagi 🌸</button></div></article>
+  <article class="card"><div class="emoji">🍀</div><h2>Tiga hal kecil yang baik</h2><p>Nggak harus besar. Hal sederhana juga layak disyukuri.</p><input class="field" id="good1" placeholder="Satu hal yang kusyukuri..."><input class="field" id="good2" style="margin-top:8px" placeholder="Hal kecil lainnya..."><input class="field" id="good3" style="margin-top:8px" placeholder="Dan satu lagi..."><div class="actions"><button class="btn" id="saveGood">Simpan hal baik 🤍</button></div><div class="muted" id="goodMsg"></div></article>
+  <article class="card"><div class="emoji">📖</div><h2>Catatan untuk hatimu</h2><p>Tulis apa pun yang ingin kamu keluarkan. Ini ruangmu sendiri.</p><textarea class="field journal" id="journal" placeholder="Hari ini aku merasa..."></textarea><div class="actions"><button class="btn" id="saveJournal">Simpan catatan</button><button class="btn light" id="clearJournal">Bersihkan</button></div><div class="muted" id="journalMsg">Catatan disimpan di browser perangkat ini.</div></article>
+  <article class="card wide center"><div class="emoji">🌤️</div><h2>Janji kecil untuk Resti</h2><p>Apa satu hal baik yang ingin kamu lakukan untuk dirimu sendiri?</p><input class="field" id="promise" style="max-width:520px" placeholder="Contoh: makan enak dan tidur lebih awal..."><div class="actions" style="justify-content:center"><button class="btn" id="savePromise">Aku memilih ini 🤍</button></div><div class="response" id="promiseMsg"></div></article>
+  <article class="card"><div class="emoji">🎁</div><h2>Kotak kejutan kecil</h2><p>Ada pesan hangat yang menunggu untuk dibuka. Klik saat kamu siap.</p><div class="surprise-box"><div class="slow-float" style="font-size:42px">🎀</div><button class="btn" id="surpriseBtn">Buka kejutan 🤍</button><div class="surprise-content" id="surpriseContent">Resti, semoga hari ini ada satu hal kecil yang membuatmu tersenyum. Kamu tidak harus menjadi sempurna untuk pantas dicintai. Terima kasih sudah bertahan sejauh ini. 🌷</div></div></article>
+  <article class="card"><div class="emoji">🌙✨</div><h2>Langit malam untuk Resti</h2><p>Di bawah langit malam yang tenang, semoga pikiranmu ikut beristirahat. Kamu tidak harus menyelesaikan semuanya malam ini. 🤍</p><p class="muted" id="skyMsg">Mode langit malam selalu menemanimu. ✨</p></article>
+  <article class="card wide"><div class="emoji">🌸</div><h2>Seberapa banyak kebaikan kecil hari ini?</h2><p>Setiap kali kamu melakukan sesuatu yang baik untuk diri sendiri, tambahkan satu kelopak.</p><div id="petalProgress"><span id="petalBar"></span></div><div class="response" id="petalCount">0 dari 5 kelopak terkumpul</div><div class="actions" style="justify-content:center"><button class="btn" id="addPetal">Aku melakukan hal baik 🌷</button><button class="btn light" id="resetPetal">Mulai lagi</button></div><div class="muted center" id="petalMessage"></div></article>
+  <article class="card wide center"><div class="emoji">🕊️</div><h2>Sebelum kamu pergi...</h2><p>Tarik napas. Rilekskan bahumu. Kamu sudah melewati banyak hal sampai hari ini. Itu bukan hal kecil.</p><div class="quote">“Kamu tidak harus mekar setiap hari. Bahkan bunga pun punya waktunya sendiri.”</div><button class="btn" id="hug">Kirim peluk virtual 🤗</button></article>
+ </section>
+ <footer>Untuk Resti, dengan hangat dan tulus ☁️<br>Semoga besok terasa sedikit lebih ringan daripada hari ini.<br><strong>You are worthy of good things. ♡</strong></footer>
+</main><div class="toast" id="toast"></div>
+<audio id="song" src="resti-music.mp3" preload="auto" loop></audio>
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const pinInputs=$$('.pins input');pinInputs.forEach((el,i)=>{el.addEventListener('input',()=>{el.value=el.value.replace(/\D/g,'').slice(-1);if(el.value&&pinInputs[i+1])pinInputs[i+1].focus()});el.addEventListener('keydown',e=>{if(e.key==='Backspace'&&!el.value&&pinInputs[i-1])pinInputs[i-1].focus();if(e.key==='Enter')unlock()})});
+const song=$('#song');song.volume=.55;
+async function startMusic(){try{await song.play();$('#play').textContent='Ⅱ';$('#musicState').textContent='Sedang diputar'}catch(e){$('#musicState').textContent='Tekan ▶ untuk memutar'}}
+function unlock(){if(pinInputs.map(x=>x.value).join('')==='1234'){$('#gate').classList.add('hide');startMusic();setTimeout(()=>$('#gate').remove(),1200);typeGreeting();for(let i=0;i<14;i++)setTimeout(floaty,i*130);setTimeout(()=>toast('Selamat datang di ruang kecilmu, Resti 🤍'),700)}else{$('#error').textContent='PIN belum tepat. Coba lagi, ya 🤍';pinInputs.forEach(x=>x.value='');pinInputs[0].focus()}}
+$('#unlock').onclick=unlock;$('#play').onclick=async()=>{if(song.paused)await startMusic();else{song.pause();$('#play').textContent='▶';$('#musicState').textContent='Dijeda'}};$('#volume').oninput=e=>song.volume=Number(e.target.value);
+function typeGreeting(){let t='Semoga kamu menemukan sedikit tenang di sini. ♡',i=0;const el=$('#typeText');const timer=setInterval(()=>{el.textContent=t.slice(0,++i);if(i>=t.length)clearInterval(timer)},55)}
+const quotes=['Kamu boleh merindukan seseorang, tanpa harus kembali ke masa lalu.','Tidak apa-apa berjalan pelan. Yang penting, kamu tetap melangkah.','Kamu tetap berharga, bahkan di hari ketika kamu sulit tersenyum.','Ada banyak hal baik yang belum sempat kamu temui.','Hari yang berat bukan berarti hidupmu akan selalu berat.','Istirahat bukan menyerah. Kamu sedang memulihkan diri.','Kamu pantas menerima cinta yang terasa aman dan tenang.','Satu hari buruk tidak menghapus semua hal baik tentang dirimu.'];let qi=0;$('#quoteBtn').onclick=()=>{qi=(qi+1)%quotes.length;$('#quote').textContent=quotes[qi]};
+const moodText={sedih:'Kalau ingin menangis, menangislah. Setelah itu, peluk dirimu sendiri sebentar. 🤍',rindu:'Rindu boleh datang. Kamu nggak harus melakukan apa pun hanya karena sedang rindu.',lelah:'Berhenti sebentar juga bagian dari perjalanan. Istirahatlah, Resti.',tenang:'Satu langkah kecil tetap sebuah kemajuan. Terima kasih sudah menjaga dirimu. 🌱',bahagia:'Simpan momen ini baik-baik. Kamu pantas punya banyak hari seperti ini! 🌈'};
+$$('[data-mood]').forEach(b=>b.onclick=()=>{$$('[data-mood]').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');$('#moodResponse').textContent=moodText[b.dataset.mood]});
+const missions=['Minum segelas air, lalu lihat langit selama satu menit.','Putar lagu yang membuatmu nyaman dan goyangkan bahu sedikit.','Rapikan satu sudut kecil di kamarmu.','Kirim pesan ke teman yang membuatmu merasa aman.','Makan camilan favoritmu tanpa terburu-buru.','Tulis tiga hal kecil yang masih kamu syukuri.','Keluar sebentar dan rasakan udara segar.','Istirahatkan mata dari layar selama lima menit.'];let mi=0;$('#missionBtn').onclick=()=>{mi=(mi+1)%missions.length;$('#mission').textContent=missions[mi];$('#missionDone').textContent='Misi baru sudah datang 🌷'};$('#doneBtn').onclick=()=>{$('#missionDone').textContent='Kamu berhasil melakukan sesuatu yang baik untuk dirimu. Proud of you! 🤍';toast('Misi kecil selesai! 🌻')};
+
+const memoryFaces=['🌸','☁️','🌙','💗','☀️','🦋'];
+let memoryDeck=[],memoryOpen=[],memoryMatched=0,memoryMoves=0,memoryBusy=false;
+function setupMemory(){
+  memoryDeck=[...memoryFaces,...memoryFaces].map((face,index)=>({face,id:index}));
+  for(let i=memoryDeck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[memoryDeck[i],memoryDeck[j]]=[memoryDeck[j],memoryDeck[i]]}
+  memoryOpen=[];memoryMatched=0;memoryMoves=0;memoryBusy=false;
+  $('#memoryMoves').textContent='Langkah: 0';$('#memoryPairs').textContent='Pasangan: 0/6';
+  $('#memoryMessage').textContent='Temukan enam pasangan gambar yang sama!';
+  const grid=$('#memoryGrid');grid.innerHTML='';
+  memoryDeck.forEach((card,index)=>{
+    const b=document.createElement('button');b.className='memory-card';b.type='button';b.textContent='?';b.setAttribute('aria-label','Kartu tertutup');
+    b.addEventListener('click',()=>flipMemory(index,b));grid.appendChild(b);
+  });
+}
+function flipMemory(index,button){
+  if(memoryBusy||button.classList.contains('revealed')||button.classList.contains('matched'))return;
+  button.textContent=memoryDeck[index].face;button.classList.add('revealed');button.setAttribute('aria-label','Gambar '+memoryDeck[index].face);
+  memoryOpen.push({index,button,face:memoryDeck[index].face});
+  if(memoryOpen.length===2){
+    memoryMoves++;$('#memoryMoves').textContent='Langkah: '+memoryMoves;
+    const [a,b]=memoryOpen;
+    if(a.face===b.face){
+      a.button.classList.add('matched');b.button.classList.add('matched');
+      a.button.classList.remove('revealed');b.button.classList.remove('revealed');
+      memoryMatched++;$('#memoryPairs').textContent='Pasangan: '+memoryMatched+'/6';
+      memoryOpen=[];
+      if(memoryMatched===6){$('#memoryMessage').textContent='Hebat! Semua gambar berhasil kamu pasangkan. 🌷';toast('Daya ingatmu keren, Resti! 🧠')}
+      else $('#memoryMessage').textContent='Cocok! Satu pasangan ditemukan. 🤍';
+    }else{
+      memoryBusy=true;$('#memoryMessage').textContent='Belum cocok. Coba ingat gambarnya, ya.';
+      setTimeout(()=>{a.button.textContent='?';b.button.textContent='?';a.button.classList.remove('revealed');b.button.classList.remove('revealed');a.button.setAttribute('aria-label','Kartu tertutup');b.button.setAttribute('aria-label','Kartu tertutup');memoryOpen=[];memoryBusy=false},900);
+    }
+  }
+}
+$('#memoryReset').onclick=setupMemory;setupMemory();
+
+function saveLocal(key,val){try{localStorage.setItem('resti_'+key,val);return true}catch(e){return false}}
+$('#saveGood').onclick=()=>{let vals=[1,2,3].map(i=>$('#good'+i).value.trim()).filter(Boolean);if(!vals.length){$('#goodMsg').textContent='Isi satu hal kecil dulu, ya.';return}saveLocal('gratitude',JSON.stringify(vals));$('#goodMsg').textContent='Tersimpan. Hal-hal kecilmu juga berarti. 🤍'};
+$('#saveJournal').onclick=()=>{$('#journalMsg').textContent=saveLocal('journal',$('#journal').value)?'Catatanmu tersimpan di browser ini. Terima kasih sudah jujur pada diri sendiri.':'Penyimpanan tidak tersedia di browser ini.'};$('#clearJournal').onclick=()=>{$('#journal').value='';saveLocal('journal','');$('#journalMsg').textContent='Catatan dibersihkan.'};
+try{$('#journal').value=localStorage.getItem('resti_journal')||'';const g=JSON.parse(localStorage.getItem('resti_gratitude')||'[]');[1,2,3].forEach((n,i)=>$('#good'+n).value=g[i]||'')}catch(e){}
+$('#savePromise').onclick=()=>{let v=$('#promise').value.trim();$('#promiseMsg').textContent=v?'Janji kecilmu: “'+v+'” Semoga kamu menjalaninya dengan lembut. 🤍':'Tulis satu hal kecil dulu, ya.';if(v)saveLocal('promise',v)};
+let breathing=false,breathTimer;$('#breathBtn').onclick=()=>{if(breathing)return;breathing=true;let left=60;let c=$('#breathCircle'),t=$('#breathText');$('#breathBtn').textContent='Sedang menemani...';c.classList.add('active');function tick(){if(left<=0){clearInterval(breathTimer);c.classList.remove('active');c.textContent='Selesai 🤍';t.textContent='Terima kasih sudah memberi dirimu waktu.';$('#breathBtn').textContent='Selesai';breathing=false;return}let elapsed=60-left;c.textContent=elapsed%8<4?'Tarik napas':'Hembuskan';t.textContent=left+' detik lagi · lakukan dengan nyaman';left--}tick();breathTimer=setInterval(tick,1000)};
+function toast(msg){let el=$('#toast');el.textContent=msg;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2300)}$('#hug').onclick=()=>{toast('Peluk hangat untuk Resti. Kamu nggak sendirian 🤗');for(let i=0;i<18;i++)setTimeout(floaty,i*70)};
+function floaty(){let x=document.createElement('span');x.className='floaty';x.textContent=['♡','☁','✧','🤍','🌸'][Math.floor(Math.random()*5)];x.style.left=Math.random()*100+'vw';x.style.fontSize=(14+Math.random()*19)+'px';x.style.animationDuration=(8+Math.random()*8)+'s';document.body.appendChild(x);setTimeout(()=>x.remove(),17000)}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});$$('.card').forEach(c=>observer.observe(c));
+document.addEventListener('click',e=>{if(e.target.closest('button')&&!e.target.classList.contains('pins')){let s=document.createElement('span');s.textContent='✦';s.style.cssText=`position:fixed;left:${e.clientX}px;top:${e.clientY}px;color:#fff;font-size:20px;pointer-events:none;z-index:15;animation:rise .7s forwards`;document.body.appendChild(s);setTimeout(()=>s.remove(),750)}});
+
+// Setiap pesan mendapatkan animasi masuk yang lembut saat terlihat.
+const messageTargets=$$('main h1,main h2,main h3,main p,main .letter,main .quote,main .response,main .muted,main .counter,main .garden-caption,main .eyebrow,main .pill,main .musicmeta strong,main .musicmeta span,main footer,main label');
+function animateMessage(el){
+ if(!el||el.closest('.memory-grid'))return;
+ el.classList.remove('message-pop');void el.offsetWidth;el.classList.add('message-pop');
+ el.closest('.card')?.classList.add('message-active');
+}
+const messageObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+ if(entry.isIntersecting){animateMessage(entry.target);messageObserver.unobserve(entry.target)}
+}),{threshold:.12});
+messageTargets.forEach(el=>messageObserver.observe(el));
+// Pesan yang berubah setelah tombol ditekan juga mendapat animasi.
+const liveTextObserver=new MutationObserver(records=>{
+ const touched=new Set();
+ records.forEach(record=>{
+   const el=record.target.nodeType===Node.TEXT_NODE?record.target.parentElement:record.target;
+   const target=el?.closest('h1,h2,h3,p,.letter,.quote,.response,.muted,.counter,.garden-caption,.musicmeta strong,.musicmeta span');
+   if(target)touched.add(target);
+ });
+ touched.forEach(animateMessage);
+});
+liveTextObserver.observe(document.querySelector('main'),{subtree:true,childList:true,characterData:true});
+$('#rebloom').onclick=()=>{
+ const garden=$('#flowerGarden');
+ garden.querySelectorAll('.stem,.leaf,.head').forEach(el=>{el.style.animation='none';});
+ garden.querySelectorAll('.stem').forEach(el=>{el.style.height='0px'});
+ garden.querySelectorAll('.leaf').forEach(el=>{el.style.opacity='0'});
+ garden.querySelectorAll('.head').forEach(el=>{el.style.opacity='0';el.style.transform='scale(.05) rotate(-35deg)'});
+ void garden.offsetWidth;
+ garden.querySelectorAll('.stem').forEach((el,i)=>{el.style.animation=`stemGrow 3.8s ${i*.42}s cubic-bezier(.2,.8,.2,1) forwards`});
+ garden.querySelectorAll('.leaf').forEach((el,i)=>{el.style.animation=`leafShow 1.2s ${2.5+(i%2)*.45}s ease forwards`});
+ garden.querySelectorAll('.head').forEach((el,i)=>{el.style.animation=`flowerOpen 2.2s ${4.1+i*.42}s cubic-bezier(.2,.8,.2,1) forwards`});
+ $('#gardenCaption').textContent='Lihat, Resti. Batangnya tumbuh, daunnya muncul, lalu bunganya mekar perlahan. 🌸';
+ $('#rebloom').textContent='Mekarkan lagi 🌸';
+ toast('Bunga-bunganya mulai tumbuh 🌱');
+};
+
+
+// Kotak pesan kejutan
+$('#surpriseBtn').onclick=()=>{const box=$('#surpriseContent');box.classList.toggle('open');$('#surpriseBtn').textContent=box.classList.contains('open')?'Tutup pesan 💌':'Buka kejutan 🤍';if(box.classList.contains('open'))toast('Satu pesan hangat untukmu 💗')};
+// Mode langit malam selalu aktif
+// Kelopak kebaikan kecil
+let petals=0;function updatePetals(){$('#petalCount').textContent=petals+' dari 5 kelopak terkumpul';$('#petalBar').style.width=(petals/5*100)+'%';$('#petalMessage').textContent=petals===5?'Lima kebaikan kecil! Kamu sedang merawat dirimu dengan indah. 🌷':petals>0?'Setiap langkah kecil tetap berarti. 🤍':''}
+$('#addPetal').onclick=()=>{petals=Math.min(5,petals+1);updatePetals();if(petals===5)toast('Kebun kebaikanmu penuh bunga! 🌸');else toast('Satu kelopak bertambah 🌷')};
+$('#resetPetal').onclick=()=>{petals=0;updatePetals()};
+// Efek gelembung lembut saat menekan area kebun bunga
+$('#flowerGarden').addEventListener('click',e=>{for(let i=0;i<7;i++){let b=document.createElement('span');b.className='bubble';b.style.left=(e.offsetX+(Math.random()-.5)*70)+'px';b.style.bottom='12px';$('#flowerGarden').appendChild(b);setTimeout(()=>b.remove(),3100)}});
+
+</script>
+</body></html>
